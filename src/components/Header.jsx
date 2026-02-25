@@ -1,10 +1,9 @@
-import React from 'react'
-
 function Header() {
   return (
-    <div>
-        <h1>My Header</h1>
-        </div>
+    <div className="header">
+      <img src="/logo.jpg" alt="Logo" />
+      <h3>Website Heading</h3>
+    </div>
   )
 }
 

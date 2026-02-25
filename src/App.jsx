@@ -9,14 +9,13 @@ import Footer from './components/Footer'
 function App() {
 
   return (
-   <div>
-    <Header />
-    <Content />
-    <Footer />
-
-     </div>
-   
+      <div className='container'>
+         <Header />
+         <Content />
+         <Footer />
+      </div>
   )
+
 }
 
 export default App
